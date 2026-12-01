@@ -1,3 +1,5 @@
+---
+---
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -20,21 +22,7 @@
 <body>
 
   <!-- NAV (same component as the homepage; links point back to home sections) -->
-  <header class="nav">
-    <div class="nav-inner">
-      <a class="brand" href="index.html"><span class="mono-mark">RD</span> Rutul Davè</a>
-      <button class="nav-toggle" aria-label="Menu" aria-expanded="false"><span></span></button>
-      <ul class="nav-links">
-        <li><a href="index.html#work">Work</a></li>
-        <li><a href="index.html#building">Building</a></li>
-        <li><a href="index.html#writing">Writing</a></li>
-        <li><a href="https://storycoach.app/users/rutul-dave/stories" target="_blank" rel="noopener">Stories</a></li>
-        <li><a href="index.html#books">Books</a></li>
-        <li><a href="index.html#awards">Awards</a></li>
-        <li><a class="nav-cta" href="mailto:rutuldave@gmail.com">Contact</a></li>
-      </ul>
-    </div>
-  </header>
+  {% include header.html %}
 
   <main class="article">
     <article class="article-wrap reveal">
