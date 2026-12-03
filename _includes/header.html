@@ -1,4 +1,5 @@
-{%- if include.home -%}{%- assign home = "" -%}{%- assign brand = "#top" -%}{%- else -%}{%- assign home = "index.html" -%}{%- assign brand = "index.html" -%}{%- endif -%}
+{%- assign base = include.base | default: "" -%}
+{%- if include.home -%}{%- assign home = "" -%}{%- assign brand = "#top" -%}{%- else -%}{%- assign home = base | append: "index.html" -%}{%- assign brand = home -%}{%- endif -%}
 <header class="nav">
     <div class="nav-inner">
       <a class="brand" href="{{ brand }}"><span class="mono-mark">RD</span> Rutul Davè</a>
@@ -10,7 +11,7 @@
         <li><a href="https://storycoach.app/users/rutul-dave/stories" target="_blank" rel="noopener">Stories</a></li>
         <li><a href="{{ home }}#books">Books</a></li>
         <li><a href="{{ home }}#awards">Awards</a></li>
-        <li><a href="consulting.html">Consulting</a></li>
+        <li><a href="{{ base }}consulting.html">Consulting</a></li>
       </ul>
     </div>
   </header>
