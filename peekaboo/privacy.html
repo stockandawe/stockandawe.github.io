@@ -1,0 +1,84 @@
+---
+---
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="author" content="Rutul Davè">
+  <meta name="description" content="Privacy policy for the Peekaboo app.">
+  <title>Peekaboo Privacy Policy — Rutul Davè</title>
+  <link rel="shortcut icon" href="../assets/ico/favicon.ico">
+  <link rel="stylesheet" href="../assets/css/site.css">
+</head>
+<body>
+
+  {% include header.html base="../" %}
+
+  <main class="article">
+    <article class="article-wrap reveal">
+      <a class="crumb" href="index.html">← Peekaboo</a>
+      <p class="article-tag">Peekaboo · Privacy</p>
+      <h1>Privacy policy</h1>
+      <p class="article-dek">Effective December 28, 2026</p>
+      <hr class="article-rule">
+
+      <div class="prose">
+        <p>This policy covers the Peekaboo app for Android. Peekaboo locks a phone's screen during a video call, so a young child can hold the phone without ending the call.</p>
+
+        <p>Peekaboo doesn't collect, store, send or share any personal or device data. The app has no internet permission, so it can't send anything off your phone.</p>
+
+        <ul>
+          <li><strong>Your Unlock Code stays on your phone.</strong> The 4-digit code you choose is the only thing Peekaboo saves. It's kept in the app's private storage and left out of backups. Deleting the app deletes it.</li>
+          <li><strong>No accounts, analytics, ads or tracking.</strong></li>
+        </ul>
+
+        <h2>How Peekaboo uses the Accessibility service</h2>
+
+        <p>Peekaboo uses Android's Accessibility service (the AccessibilityService API) only to make the lock work:</p>
+
+        <ul>
+          <li>It shows the 🔒 button, and an invisible shield over your video call.</li>
+          <li>While the screen is locked, it receives your touches so they don't reach the call app. It checks them only for the unlock gesture, a 3-second hold on the top-left corner. Touches aren't stored.</li>
+          <li>While Armed, it notes which app is in front, by app name only, so it can reopen your call if it gets closed while locked. It keeps this in memory only, and forgets it when the lock is released or disarmed.</li>
+          <li>It notices when Android's power menu or lock screen opens, so you can still use them. To do this it reads the labels and window titles of Android's own system screens, never anything from other apps.</li>
+        </ul>
+
+        <p>Peekaboo doesn't read, record or send anything shown by your apps.</p>
+
+        <h2>Children</h2>
+
+        <p>Peekaboo is meant for parents and carers. It doesn't collect any data from anyone, children included.</p>
+
+        <h2>Changes</h2>
+
+        <p>If this policy changes, the new version will be posted on this page with a new effective date.</p>
+
+        <h2>Contact</h2>
+
+        <p>Questions: <a href="mailto:apps@rutuldave.com?subject=Call%20Lock%20privacy">apps@rutuldave.com</a></p>
+      </div>
+
+      <nav class="article-nav">
+        <a href="index.html">← Peekaboo</a>
+        <a href="../index.html">Home →</a>
+      </nav>
+    </article>
+  </main>
+
+  <!-- FOOTER (same component as the homepage) -->
+  <footer class="footer">
+    <div class="wrap footer-grid">
+      <span class="footer-brand">Rutul Davè</span>
+      <ul class="footer-links">
+        <li><a href="https://www.linkedin.com/in/rutul-dave/" target="_blank" rel="noopener" aria-label="LinkedIn"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9h4v12H3zM9 9h3.8v1.7h.05c.53-1 1.83-2.05 3.77-2.05C20.3 8.65 21 11 21 14.1V21h-4v-6.1c0-1.45-.03-3.3-2-3.3-2.01 0-2.32 1.57-2.32 3.2V21H9z"/></svg></a></li>
+        <li><a href="https://github.com/stockandawe" target="_blank" rel="noopener" aria-label="GitHub"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.48 2 2 6.58 2 12.26c0 4.5 2.87 8.32 6.84 9.67.5.1.68-.22.68-.49v-1.7c-2.78.62-3.37-1.36-3.37-1.36-.45-1.18-1.11-1.5-1.11-1.5-.91-.64.07-.62.07-.62 1 .07 1.53 1.06 1.53 1.06.89 1.56 2.34 1.11 2.91.85.09-.66.35-1.11.63-1.36-2.22-.26-4.55-1.14-4.55-5.06 0-1.12.39-2.03 1.03-2.75-.1-.26-.45-1.3.1-2.7 0 0 .84-.28 2.75 1.05A9.4 9.4 0 0 1 12 6.84c.85 0 1.71.12 2.51.34 1.91-1.33 2.75-1.05 2.75-1.05.55 1.4.2 2.44.1 2.7.64.72 1.03 1.63 1.03 2.75 0 3.93-2.34 4.79-4.57 5.05.36.32.68.94.68 1.9v2.82c0 .27.18.6.69.49A10.02 10.02 0 0 0 22 12.26C22 6.58 17.52 2 12 2z"/></svg></a></li>
+        <li><a href="mailto:rutuldave@gmail.com" aria-label="Email"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m4 7 8 6 8-6"/></svg></a></li>
+      </ul>
+      <span class="footer-copy">© 2026 Rutul Davè</span>
+    </div>
+  </footer>
+
+  <script src="../assets/js/site.js"></script>
+</body>
+</html>
